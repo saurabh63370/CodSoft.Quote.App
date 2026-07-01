@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/ios_gradient_background"
+    android:padding="24dp">
+
+    <!-- The actual Glassmorphic Container Card -->
+    <LinearLayout
+        android:id="@+id/glassCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:background="@drawable/glass_card_background"
+        android:padding="32dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tvQuoteTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quote of the Day"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:id="@+id/tvQuoteText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Click below to get inspired!"
+            android:textSize="18sp"
+            android:textStyle="italic"
+            android:textColor="#E6FFFFFF"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="32dp"/>
+
+        <Button
+            android:id="@+id/btnNewQuote"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="New Quote"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:backgroundTint="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnShareQuote"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Share"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#26FFFFFF"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnFavoriteQuote"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Favorite"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#26FFFFFF"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>
